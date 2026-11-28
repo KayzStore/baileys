@@ -1,6 +1,6 @@
 {
   "name": "@whiskeysockets/baileys",
-  "version": "7.0.0-rc13",
+  "version": "7.0.0-rc14",
   "type": "module",
   "main": "lib/index.cjs",
   "module": "lib/index.js",
